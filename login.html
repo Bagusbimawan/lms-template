@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CertiLearn - Login</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+    <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+</head>
+
+<body>
+    <div class="auth-page">
+        <!-- Left: Image -->
+        <div class="auth-image-side">
+            <div class="auth-image-container">
+                <img src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?auto=format&fit=crop&w=800&q=80"
+                    alt="Learning">
+                <div class="auth-image-overlay">
+                    <h2 style="font-size:1.5rem;font-weight:700;margin-bottom:0.25rem;">Start your learning journey</h2>
+                    <p style="font-size:0.9rem;opacity:0.85;">Master new skills and earn professional certifications.
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Right: Form -->
+        <div class="auth-form-side">
+            <div class="auth-form-wrapper">
+                <div class="text-center mb-6">
+                    <div class="flex items-center justify-center gap-2 mb-4">
+                        <ion-icon name="school" style="font-size:2rem;color:var(--primary-500);"></ion-icon>
+                        <span style="font-size:1.5rem;font-weight:800;color:var(--gray-900);">CertiLearn</span>
+                    </div>
+                    <h1 class="text-2xl font-bold text-gray-900 mb-1">Welcome to CertiLearn!</h1>
+                    <p class="text-sm text-gray-500">Your gateway to professional certifications.</p>
+                </div>
+
+                <!-- Tabs -->
+                <div class="auth-tabs">
+                    <button class="auth-tab active" id="tabLogin" onclick="switchTab('login')">Login</button>
+                    <button class="auth-tab" id="tabRegister" onclick="switchTab('register')">Register</button>
+                </div>
+
+                <!-- Login Form -->
+                <form id="loginForm">
+                    <div class="space-y-4">
+                        <div>
+                            <label class="block text-sm font-semibold text-gray-700 mb-2">Email Address</label>
+                            <input type="email" id="email" class="input" placeholder="Enter your Email Address"
+                                required>
+                        </div>
+                        <div>
+                            <label class="block text-sm font-semibold text-gray-700 mb-2">Password</label>
+                            <input type="password" id="password" class="input" placeholder="Enter your Password"
+                                required>
+                        </div>
+                        <div class="flex items-center justify-between text-sm mt-2">
+                            <label class="flex items-center gap-2 text-gray-600 cursor-pointer">
+                                <input type="checkbox" style="accent-color:var(--primary-500);width:16px;height:16px;">
+                                Remember me
+                            </label>
+                            <a href="#" class="text-primary-600 font-medium">Forgot Password?</a>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-lg w-full mt-4">Login</button>
+                    </div>
+                </form>
+
+                <!-- Register Form (hidden) -->
+                <form id="registerForm" class="hidden">
+                    <div class="space-y-4">
+                        <div>
+                            <label class="block text-sm font-semibold text-gray-700 mb-2">Full Name</label>
+                            <input type="text" id="regName" class="input" placeholder="Enter your Full Name" required>
+                        </div>
+                        <div>
+                            <label class="block text-sm font-semibold text-gray-700 mb-2">Email Address</label>
+                            <input type="email" id="regEmail" class="input" placeholder="Enter your Email Address"
+                                required>
+                        </div>
+                        <div>
+                            <label class="block text-sm font-semibold text-gray-700 mb-2">Role</label>
+                            <select id="regRole" class="input" required>
+                                <option value="student">Student</option>
+                                <option value="instructor">Instructor</option>
+                                <option value="admin">Administrator</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label class="block text-sm font-semibold text-gray-700 mb-2">Password</label>
+                            <input type="password" id="regPassword" class="input" placeholder="Enter your Password"
+                                required>
+                        </div>
+
+                        <!-- Profile Photo Upload -->
+                        <div>
+                            <label class="block text-sm font-semibold text-gray-700 mb-2">Profile Photo
+                                (Optional)</label>
+                            <div class="image-upload-area" id="avatarUploadArea"
+                                onclick="document.getElementById('avatarInput').click()">
+                                <ion-icon name="cloud-upload-outline"
+                                    style="font-size:2rem;color:var(--gray-400);"></ion-icon>
+                                <p class="text-sm text-gray-500 mt-1">Click to upload photo</p>
+                                <input type="file" id="avatarInput" accept="image/*" style="display:none;">
+                            </div>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary btn-lg w-full mt-4">Register</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/db.js"></script>
+    <script src="js/auth.js"></script>
+    <script>
+        function switchTab(tab) {
+            const loginForm = document.getElementById('loginForm');
+            const registerForm = document.getElementById('registerForm');
+            const tabLogin = document.getElementById('tabLogin');
+            const tabRegister = document.getElementById('tabRegister');
+
+            if (tab === 'login') {
+                loginForm.classList.remove('hidden');
+                registerForm.classList.add('hidden');
+                tabLogin.classList.add('active');
+                tabRegister.classList.remove('active');
+            } else {
+                loginForm.classList.add('hidden');
+                registerForm.classList.remove('hidden');
+                tabLogin.classList.remove('active');
+                tabRegister.classList.add('active');
+            }
+        }
+
+        // Avatar upload preview
+        document.getElementById('avatarInput').addEventListener('change', function(e) {
+            const file = e.target.files[0];
+            if (!file) return;
+            const reader = new FileReader();
+            reader.onload = function(ev) {
+                const area = document.getElementById('avatarUploadArea');
+                area.innerHTML = '<img src="' + ev.target.result + '" alt="Avatar" style="max-height:120px;border-radius:12px;margin:0 auto;">';
+                area.classList.add('has-image');
+                area.dataset.base64 = ev.target.result;
+            };
+            reader.readAsDataURL(file);
+        });
+    </script>
+</body>
+
+</html>

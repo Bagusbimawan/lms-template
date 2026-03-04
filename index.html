@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CertiLearn - Modern Certification LMS Platform</title>
+    <meta name="description"
+        content="Master new skills and earn professional certifications with CertiLearn. Browse courses, get certified, advance your career.">
+    <link rel="stylesheet" href="css/style.css">
+    <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+    <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+</head>
+
+<body style="background:#fff;">
+
+    <!-- Navbar -->
+    <nav class="landing-nav" id="navbar">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center" style="height:72px;">
+                <div class="flex items-center gap-2">
+                    <ion-icon name="school" style="font-size:1.75rem;color:var(--primary-500);"></ion-icon>
+                    <span
+                        style="font-size:1.3rem;font-weight:800;color:var(--gray-900);letter-spacing:-0.02em;">CertiLearn</span>
+                </div>
+                <div class="hidden md:flex" style="gap:2rem;">
+                    <a href="#hero" class="text-gray-600 font-medium" style="transition:color 0.2s;"
+                        onmouseover="this.style.color='var(--primary-600)'" onmouseout="this.style.color=''">Home</a>
+                    <a href="#courses" class="text-gray-600 font-medium" style="transition:color 0.2s;"
+                        onmouseover="this.style.color='var(--primary-600)'" onmouseout="this.style.color=''">Courses</a>
+                    <a href="#features" class="text-gray-600 font-medium" style="transition:color 0.2s;"
+                        onmouseover="this.style.color='var(--primary-600)'"
+                        onmouseout="this.style.color=''">Features</a>
+                    <a href="#demo" class="text-gray-600 font-medium" style="transition:color 0.2s;"
+                        onmouseover="this.style.color='var(--primary-600)'" onmouseout="this.style.color=''">Demo</a>
+                </div>
+                <div class="flex items-center gap-3">
+                    <a href="login.html" class="btn btn-outline btn-sm hidden sm:flex">Sign In</a>
+                    <a href="login.html" class="btn btn-primary btn-sm">Get Started</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero-section">
+        <div class="hero-blob-1"></div>
+        <div class="hero-blob-2"></div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <!-- Top: Welcome Row -->
+            <div class="mb-3">
+                <p class="text-lg text-gray-600 font-medium">Welcome back, ready for your next lesson? 👋</p>
+            </div>
+
+            <!-- Featured Courses Cards -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-6 mb-16">
+                <div class="hero-course-card">
+                    <div style="height:180px;overflow:hidden;">
+                        <img src="https://images.unsplash.com/photo-1593720213428-28a5b9e94613?auto=format&fit=crop&w=600&q=80"
+                            alt="Frontend" style="width:100%;height:100%;object-fit:cover;">
+                    </div>
+                    <div class="p-4">
+                        <h4 class="font-bold text-gray-900">Frontend Web Mastery</h4>
+                        <p class="text-sm text-gray-500 mt-1">Master HTML, CSS, and JavaScript</p>
+                    </div>
+                </div>
+                <div class="hero-course-card">
+                    <div style="height:180px;overflow:hidden;">
+                        <img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=600&q=80"
+                            alt="Backend" style="width:100%;height:100%;object-fit:cover;">
+                    </div>
+                    <div class="p-4">
+                        <h4 class="font-bold text-gray-900">Backend Engineering</h4>
+                        <p class="text-sm text-gray-500 mt-1">Build scalable server-side systems</p>
+                    </div>
+                </div>
+                <div class="hero-course-card">
+                    <div style="height:180px;overflow:hidden;">
+                        <img src="https://images.unsplash.com/photo-1531403009284-440f080d1e12?auto=format&fit=crop&w=600&q=80"
+                            alt="UX" style="width:100%;height:100%;object-fit:cover;">
+                    </div>
+                    <div class="p-4">
+                        <h4 class="font-bold text-gray-900">UX/UI Design</h4>
+                        <p class="text-sm text-gray-500 mt-1">Design beautiful user experiences</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Category Icons -->
+            <div class="text-center mb-16">
+                <h2 class="text-2xl font-bold text-gray-900 mb-2">Choose your favourite course from top categories</h2>
+                <p class="text-gray-500 mb-8">Explore our wide range of certification programs</p>
+                <div class="grid grid-cols-2 sm:grid-cols-2 md:grid-cols-4 gap-4 max-w-4xl mx-auto">
+                    <div class="flex flex-col items-center gap-3 p-5 rounded-2xl bg-white border border-gray-100 shadow-sm cursor-pointer transition-all"
+                        style="transition:all 0.2s;"
+                        onmouseover="this.style.borderColor='var(--primary-300)';this.style.boxShadow='var(--shadow-md)'"
+                        onmouseout="this.style.borderColor='';this.style.boxShadow=''">
+                        <div class="stat-icon teal"><ion-icon name="color-palette"></ion-icon></div>
+                        <span class="font-semibold text-gray-800 text-sm">Design</span>
+                    </div>
+                    <div class="flex flex-col items-center gap-3 p-5 rounded-2xl bg-white border border-gray-100 shadow-sm cursor-pointer transition-all"
+                        style="transition:all 0.2s;"
+                        onmouseover="this.style.borderColor='var(--primary-300)';this.style.boxShadow='var(--shadow-md)'"
+                        onmouseout="this.style.borderColor='';this.style.boxShadow=''">
+                        <div class="stat-icon blue"><ion-icon name="code-slash"></ion-icon></div>
+                        <span class="font-semibold text-gray-800 text-sm">Development</span>
+                    </div>
+                    <div class="flex flex-col items-center gap-3 p-5 rounded-2xl bg-white border border-gray-100 shadow-sm cursor-pointer transition-all"
+                        style="transition:all 0.2s;"
+                        onmouseover="this.style.borderColor='var(--primary-300)';this.style.boxShadow='var(--shadow-md)'"
+                        onmouseout="this.style.borderColor='';this.style.boxShadow=''">
+                        <div class="stat-icon yellow"><ion-icon name="bulb"></ion-icon></div>
+                        <span class="font-semibold text-gray-800 text-sm">Marketing</span>
+                    </div>
+                    <div class="flex flex-col items-center gap-3 p-5 rounded-2xl bg-white border border-gray-100 shadow-sm cursor-pointer transition-all"
+                        style="transition:all 0.2s;"
+                        onmouseover="this.style.borderColor='var(--primary-300)';this.style.boxShadow='var(--shadow-md)'"
+                        onmouseout="this.style.borderColor='';this.style.boxShadow=''">
+                        <div class="stat-icon red"><ion-icon name="business"></ion-icon></div>
+                        <span class="font-semibold text-gray-800 text-sm">Business</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" style="padding:5rem 0;background:#fff;">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-12">
+                <span class="badge badge-teal mb-4" style="display:inline-block;">Platform Features</span>
+                <h2 class="text-3xl font-bold text-gray-900 mb-3">Everything you need to succeed</h2>
+                <p class="text-gray-500">From course creation to certification issuance, we handle it all.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="p-8 rounded-2xl bg-gray-50 transition-all"
+                    style="border:1px solid var(--gray-100);transition:all 0.3s;"
+                    onmouseover="this.style.background='#fff';this.style.boxShadow='var(--shadow-lg)';this.style.transform='translateY(-4px)'"
+                    onmouseout="this.style.background='';this.style.boxShadow='';this.style.transform=''">
+                    <div class="stat-icon teal mb-5"><ion-icon name="play-circle"></ion-icon></div>
+                    <h4 class="text-lg font-bold text-gray-900 mb-2">Interactive Lessons</h4>
+                    <p class="text-gray-500 text-sm leading-relaxed">Rich curriculums with video links and step-by-step
+                        explanations to guide learners through each concept.</p>
+                </div>
+                <div class="p-8 rounded-2xl bg-gray-50 transition-all"
+                    style="border:1px solid var(--gray-100);transition:all 0.3s;"
+                    onmouseover="this.style.background='#fff';this.style.boxShadow='var(--shadow-lg)';this.style.transform='translateY(-4px)'"
+                    onmouseout="this.style.background='';this.style.boxShadow='';this.style.transform=''">
+                    <div class="stat-icon purple mb-5"><ion-icon name="clipboard"></ion-icon></div>
+                    <h4 class="text-lg font-bold text-gray-900 mb-2">Automated Exams</h4>
+                    <p class="text-gray-500 text-sm leading-relaxed">Students take auto-graded quizzes and the system
+                        checks against passing thresholds instantly.</p>
+                </div>
+                <div class="p-8 rounded-2xl bg-gray-50 transition-all"
+                    style="border:1px solid var(--gray-100);transition:all 0.3s;"
+                    onmouseover="this.style.background='#fff';this.style.boxShadow='var(--shadow-lg)';this.style.transform='translateY(-4px)'"
+                    onmouseout="this.style.background='';this.style.boxShadow='';this.style.transform=''">
+                    <div class="stat-icon green mb-5"><ion-icon name="ribbon"></ion-icon></div>
+                    <h4 class="text-lg font-bold text-gray-900 mb-2">Digital Certificates</h4>
+                    <p class="text-gray-500 text-sm leading-relaxed">Generate verified digital certificates with unique
+                        IDs that students can print or share.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Banner -->
+    <section id="courses" style="padding:4rem 0;">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div
+                style="background:linear-gradient(135deg,var(--primary-600),var(--primary-700));border-radius:var(--radius-2xl);padding:3rem;text-align:center;color:white;position:relative;overflow:hidden;">
+                <div
+                    style="position:absolute;top:-50px;right:-50px;width:200px;height:200px;background:rgba(255,255,255,0.08);border-radius:50%;">
+                </div>
+                <div
+                    style="position:absolute;bottom:-30px;left:-30px;width:150px;height:150px;background:rgba(255,255,255,0.05);border-radius:50%;">
+                </div>
+                <h2 class="text-3xl font-bold mb-3 relative z-10">Online coaching lessons for remote learning</h2>
+                <p class="mb-6 relative z-10" style="opacity:0.85;max-width:600px;margin-left:auto;margin-right:auto;">
+                    Start your certification journey today. No backend, no setup — everything runs right in your
+                    browser.</p>
+                <a href="login.html" class="btn bg-white text-primary-700 font-bold px-8 py-3 relative z-10"
+                    style="border-radius:var(--radius-full);">Join CertiLearn Free</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Demo Credentials -->
+    <section id="demo" style="padding:5rem 0;background:var(--gray-50);">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-3 gap-8 items-start">
+                <div class="lg:col-span-2">
+                    <h2 class="text-3xl font-bold text-gray-900 mb-2">Try it instantly with demo accounts</h2>
+                    <p class="text-gray-500 mb-8">Sign in with any of these pre-loaded accounts to explore each role.
+                    </p>
+
+                    <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-4">
+                        <div class="card p-5 text-center" style="border-top:3px solid var(--accent);">
+                            <div style="width:56px;height:56px;border-radius:50%;margin:0 auto 1rem;display:flex;align-items:center;justify-content:center;font-size:1.5rem;"
+                                class="stat-icon red">
+                                <ion-icon name="shield-checkmark"></ion-icon>
+                            </div>
+                            <h4 class="font-bold text-gray-900 mb-1">Admin</h4>
+                            <p class="text-xs text-gray-500 mb-2">Manages certifications & users</p>
+                            <div
+                                style="background:var(--gray-50);border-radius:var(--radius-md);padding:0.75rem;font-size:0.8rem;color:var(--gray-700);">
+                                <strong>admin@demo.com</strong><br>Pass: <strong>123</strong>
+                            </div>
+                        </div>
+                        <div class="card p-5 text-center" style="border-top:3px solid var(--primary-500);">
+                            <div style="width:56px;height:56px;border-radius:50%;margin:0 auto 1rem;display:flex;align-items:center;justify-content:center;font-size:1.5rem;"
+                                class="stat-icon teal">
+                                <ion-icon name="easel"></ion-icon>
+                            </div>
+                            <h4 class="font-bold text-gray-900 mb-1">Instructor</h4>
+                            <p class="text-xs text-gray-500 mb-2">Creates courses & lessons</p>
+                            <div
+                                style="background:var(--gray-50);border-radius:var(--radius-md);padding:0.75rem;font-size:0.8rem;color:var(--gray-700);">
+                                <strong>instructor@demo.com</strong><br>Pass: <strong>123</strong>
+                            </div>
+                        </div>
+                        <div class="card p-5 text-center" style="border-top:3px solid var(--success);">
+                            <div style="width:56px;height:56px;border-radius:50%;margin:0 auto 1rem;display:flex;align-items:center;justify-content:center;font-size:1.5rem;"
+                                class="stat-icon green">
+                                <ion-icon name="person"></ion-icon>
+                            </div>
+                            <h4 class="font-bold text-gray-900 mb-1">Student</h4>
+                            <p class="text-xs text-gray-500 mb-2">Learns, takes exams, earns certs</p>
+                            <div
+                                style="background:var(--gray-50);border-radius:var(--radius-md);padding:0.75rem;font-size:0.8rem;color:var(--gray-700);">
+                                <strong>student@demo.com</strong><br>Pass: <strong>123</strong>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div>
+                    <div class="card p-6" style="border-left:3px solid var(--primary-500);">
+                        <h3 class="font-bold text-gray-900 mb-3 flex items-center gap-2"><ion-icon
+                                name="information-circle" style="color:var(--primary-500);"></ion-icon> How it works
+                        </h3>
+                        <ul class="space-y-3 text-sm text-gray-600">
+                            <li class="flex gap-2"><span style="color:var(--primary-500);font-weight:700;">1.</span>
+                                Admin creates certification programs</li>
+                            <li class="flex gap-2"><span style="color:var(--primary-500);font-weight:700;">2.</span>
+                                Instructor builds courses & lessons</li>
+                            <li class="flex gap-2"><span style="color:var(--primary-500);font-weight:700;">3.</span>
+                                Student enrolls & learns</li>
+                            <li class="flex gap-2"><span style="color:var(--primary-500);font-weight:700;">4.</span>
+                                Student takes quiz</li>
+                            <li class="flex gap-2"><span style="color:var(--primary-500);font-weight:700;">5.</span>
+                                Certificate generated!</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="landing-footer">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <div class="flex items-center justify-center gap-2 mb-4">
+                <ion-icon name="school" style="font-size:1.5rem;color:var(--primary-400);"></ion-icon>
+                <span style="font-size:1.15rem;font-weight:700;color:white;">CertiLearn</span>
+            </div>
+            <p class="text-sm mb-6">&copy; 2026 CertiLearn LMS Demo. No real backend, just pure magic.</p>
+
+            <div style="max-width:400px;margin:0 auto;">
+                <p class="text-xs text-gray-500 mb-2">Subscribe to get our newsletter</p>
+                <div class="flex gap-2">
+                    <input type="email" class="input input-square flex-1" placeholder="Your Email"
+                        style="border-color:var(--gray-700);background:var(--gray-800);color:white;font-size:0.85rem;">
+                    <button class="btn btn-primary btn-sm">Subscribe</button>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/db.js"></script>
+    <script>
+        window.addEventListener('scroll', () => {
+            const nav = document.getElementById('navbar');
+            if (window.scrollY > 20) nav.classList.add('scrolled');
+            else nav.classList.remove('scrolled');
+        });
+    </script>
+</body>
+
+</html>
